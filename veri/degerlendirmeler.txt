@@ -1,0 +1,10 @@
+basvuruNo=1001
+ogrenciNo=123456
+projePuani=80
+duzenPuani=90
+sunumPuani=70
+icerikPuani=85
+mulakatPuani=75
+isYeriPuani=85
+toplamPuan=79.75
+kabulEdilenGun=15

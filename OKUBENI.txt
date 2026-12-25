@@ -1,0 +1,21 @@
+DERLEME:  g++ -std=c++11 *.cpp -o staj
+CALISTIRMA:  ./staj        (Windows: staj.exe)
+"veri" klasoru programin calistirildigi klasorde olmalidir.
+Visual Studio: .cpp/.h dosyalarini projeye ekleyin, "veri" klasorunu proje klasorune kopyalayin.
+
+GIRIS BILGILERI
+Ogrenci: 123456 - 123459      Komisyon: komisyon1 / 1234
+Hazir senaryolar veri klasorundeki test verileriyle gelir.
+
+YONERGEDE BELIRTILMEYEN, BIZIM YAPTIGIMIZ VARSAYIMLAR
+- Kesirli kabul gunu asagi yuvarlanir (test verilerindeki gibi).
+- Yaz/yariyil donemleri tatil_donemleri.txt dosyasindan okunur (yonergede olmayan ek dosya).
+  Tarihler temsilidir; universitenin akademik takvimine gore duzeltin.
+- resmi_tatiller.txt 2026-2027 icindir, yarim gunler (arife, 28 Ekim) is gunu sayilir.
+  Dini bayram tarihlerini resmi takvimden kontrol edin.
+- ogrenciler.txt istege bagli 6. alan: onceki kabul edilen gun; 7. alan: 1 = donem ici staj izni.
+- Basvuru tarihi bilgisayarin tarihinden alinir.
+- Kurumun egitim alaniyla iliskisi komisyon onayinda sorulur.
+- 40/60 gun sinirinda degerlendirilmis stajlar kabul edilen, digerleri basvurulan gunle sayilir.
+- Sonlandirma, staj bitis tarihi gecmeden yapilamaz.
+- Degerlendirmeye alma, durum adini degistirmeden basvuru kaydinda isaretlenir.

@@ -1,0 +1,4 @@
+123456;Ali;Yilmaz;Bilgisayar Muhendisligi;4
+123457;Ayse;Demir;Bilgisayar Muhendisligi;6
+123458;Mehmet;Kaya;Bilgisayar Muhendisligi;2
+123459;Zeynep;Celik;Bilgisayar Muhendisligi;4

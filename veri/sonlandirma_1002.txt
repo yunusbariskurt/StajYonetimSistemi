@@ -1,0 +1,11 @@
+basvuruNo=1002
+ogrenciNo=123457
+stajDefteriTeslim=1
+muhendisBelgesiTeslim=1
+imzalarTam=1
+sigortaUygun=1
+fiiliStajGunu=20
+projeAdi=Kutuphane Otomasyonu
+projeAciklamasi=C++ ile kitap ve uye kayit sistemi gelistirildi.
+raporAciklamasi=Veritabani ve arayuz testleri yapildi.
+isYeriPuani=90

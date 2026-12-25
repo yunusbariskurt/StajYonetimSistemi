@@ -1,0 +1,9 @@
+basvuruNo=1001
+ogrenciNo=123456
+ad=Ali
+soyad=Yilmaz
+kurumAdi=ABC Yazilim A.S.
+basvurulanGun=20
+hesaplananIsGunu=20
+fiiliStajGunu=20
+kabulEdilenGun=15

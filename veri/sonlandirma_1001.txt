@@ -1,0 +1,11 @@
+basvuruNo=1001
+ogrenciNo=123456
+stajDefteriTeslim=1
+muhendisBelgesiTeslim=1
+imzalarTam=1
+sigortaUygun=1
+fiiliStajGunu=20
+projeAdi=Stok Takip Sistemi
+projeAciklamasi=C++ ile stok takip uygulamasi gelistirildi.
+raporAciklamasi=Yazilim gelistirme ve test faaliyetleri yapildi.
+isYeriPuani=85
